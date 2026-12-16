@@ -1,0 +1,294 @@
+[
+  {
+    "scenario": "S1-norma",
+    "state": "PAID",
+    "paid_seller_rub": 1018500.0,
+    "refunded_buyer_rub": 15277.5,
+    "reserve_rub": 0.0,
+    "passed": true,
+    "journal": [
+      {
+        "at": "2026-12-18T12:00",
+        "event": "RESERVE",
+        "before": "AGREED",
+        "after": "FUNDED",
+        "note": "принято",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T08:00",
+        "event": "SHIP",
+        "before": "FUNDED",
+        "after": "SHIPPED",
+        "note": "принято",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T15:00",
+        "event": "ACCEPTANCE",
+        "before": "SHIPPED",
+        "after": "SHIPPED",
+        "note": "вес 100 т",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "QUALITY",
+        "before": "SHIPPED",
+        "after": "SHIPPED",
+        "note": "влажность 14.0%, сорная 2.0%",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "CHECK",
+        "before": "SHIPPED",
+        "after": "ACCEPTED",
+        "note": "корректировка +0.00%, итоговая цена 1018500.00 руб.",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "PAYMENT",
+        "before": "ACCEPTED",
+        "after": "PAID",
+        "note": "продавцу 1018500.00, возврат покупателю 15277.50 руб.",
+        "reserve": 0
+      }
+    ]
+  },
+  {
+    "scenario": "S2-vlazhnost",
+    "state": "PAID",
+    "paid_seller_rub": 998130.0,
+    "refunded_buyer_rub": 35647.5,
+    "reserve_rub": 0.0,
+    "passed": true,
+    "journal": [
+      {
+        "at": "2026-12-18T12:00",
+        "event": "RESERVE",
+        "before": "AGREED",
+        "after": "FUNDED",
+        "note": "принято",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T08:00",
+        "event": "SHIP",
+        "before": "FUNDED",
+        "after": "SHIPPED",
+        "note": "принято",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T15:00",
+        "event": "ACCEPTANCE",
+        "before": "SHIPPED",
+        "after": "SHIPPED",
+        "note": "вес 100 т",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "QUALITY",
+        "before": "SHIPPED",
+        "after": "SHIPPED",
+        "note": "влажность 16.0%, сорная 2.0%",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "CHECK",
+        "before": "SHIPPED",
+        "after": "ACCEPTED",
+        "note": "корректировка -2.00%, итоговая цена 998130.00 руб.",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "PAYMENT",
+        "before": "ACCEPTED",
+        "after": "PAID",
+        "note": "продавцу 998130.00, возврат покупателю 35647.50 руб.",
+        "reserve": 0
+      }
+    ]
+  },
+  {
+    "scenario": "S3-ves",
+    "state": "DISPUTE",
+    "paid_seller_rub": 0.0,
+    "refunded_buyer_rub": 0.0,
+    "reserve_rub": 1033777.5,
+    "passed": true,
+    "journal": [
+      {
+        "at": "2026-12-18T12:00",
+        "event": "RESERVE",
+        "before": "AGREED",
+        "after": "FUNDED",
+        "note": "принято",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T08:00",
+        "event": "SHIP",
+        "before": "FUNDED",
+        "after": "SHIPPED",
+        "note": "принято",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T15:00",
+        "event": "ACCEPTANCE",
+        "before": "SHIPPED",
+        "after": "SHIPPED",
+        "note": "вес 97 т",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "QUALITY",
+        "before": "SHIPPED",
+        "after": "SHIPPED",
+        "note": "влажность 14.0%, сорная 2.0%",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "CHECK",
+        "before": "SHIPPED",
+        "after": "DISPUTE",
+        "note": "вес вне допуска; деньги остаются в резерве",
+        "reserve": 103377750
+      }
+    ]
+  },
+  {
+    "scenario": "S4-bez-podpisi",
+    "state": "SHIPPED",
+    "paid_seller_rub": 0.0,
+    "refunded_buyer_rub": 0.0,
+    "reserve_rub": 1033777.5,
+    "passed": true,
+    "journal": [
+      {
+        "at": "2026-12-18T12:00",
+        "event": "RESERVE",
+        "before": "AGREED",
+        "after": "FUNDED",
+        "note": "принято",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T08:00",
+        "event": "SHIP",
+        "before": "FUNDED",
+        "after": "SHIPPED",
+        "note": "принято",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T15:00",
+        "event": "ACCEPTANCE",
+        "before": "SHIPPED",
+        "after": "SHIPPED",
+        "note": "вес 100 т",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "QUALITY",
+        "before": "SHIPPED",
+        "after": "SHIPPED",
+        "note": "ОТКЛОНЕНО: нет подписи или подпись неверна",
+        "reserve": 103377750
+      }
+    ]
+  },
+  {
+    "scenario": "S5-net-rezerva",
+    "state": "CANCELLED",
+    "paid_seller_rub": 0.0,
+    "refunded_buyer_rub": 0.0,
+    "reserve_rub": 0.0,
+    "passed": true,
+    "journal": [
+      {
+        "at": "2026-12-21T09:00",
+        "event": "DEADLINE",
+        "before": "AGREED",
+        "after": "CANCELLED",
+        "note": "резерв не поступил к сроку, отмена до отгрузки",
+        "reserve": 0
+      },
+      {
+        "at": "2026-12-21T10:00",
+        "event": "SHIP",
+        "before": "CANCELLED",
+        "after": "CANCELLED",
+        "note": "ОТКЛОНЕНО: недопустимо в состоянии CANCELLED",
+        "reserve": 0
+      }
+    ]
+  },
+  {
+    "scenario": "S6-avans",
+    "state": "PAID",
+    "paid_seller_rub": 998130.0,
+    "refunded_buyer_rub": 35647.5,
+    "reserve_rub": 0.0,
+    "passed": true,
+    "journal": [
+      {
+        "at": "2026-12-18T12:00",
+        "event": "RESERVE",
+        "before": "AGREED",
+        "after": "FUNDED",
+        "note": "принято",
+        "reserve": 103377750
+      },
+      {
+        "at": "2026-12-21T08:00",
+        "event": "SHIP",
+        "before": "FUNDED",
+        "after": "SHIPPED",
+        "note": "отгрузка, аванс 305550.00 руб.",
+        "reserve": 72822750
+      },
+      {
+        "at": "2026-12-21T15:00",
+        "event": "ACCEPTANCE",
+        "before": "SHIPPED",
+        "after": "SHIPPED",
+        "note": "вес 100 т",
+        "reserve": 72822750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "QUALITY",
+        "before": "SHIPPED",
+        "after": "SHIPPED",
+        "note": "влажность 16.0%, сорная 2.0%",
+        "reserve": 72822750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "CHECK",
+        "before": "SHIPPED",
+        "after": "ACCEPTED",
+        "note": "корректировка -2.00%, итоговая цена 998130.00 руб.",
+        "reserve": 72822750
+      },
+      {
+        "at": "2026-12-21T17:00",
+        "event": "PAYMENT",
+        "before": "ACCEPTED",
+        "after": "PAID",
+        "note": "продавцу 692580.00, возврат покупателю 35647.50 руб.",
+        "reserve": 0
+      }
+    ]
+  }
+]
